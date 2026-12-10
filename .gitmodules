@@ -1,0 +1,12 @@
+[submodule "sunbaby-config-server"]
+	path = sunbaby-config-server
+	url = https://github.com/Dmlehan/sunbaby-config-server.git
+	branch = main
+[submodule "sunbaby-eureka-server"]
+	path = sunbaby-eureka-server
+	url = https://github.com/Dmlehan/sunbaby-eureka-server.git
+	branch = main
+[submodule "sunbaby-api-gateway"]
+	path = sunbaby-api-gateway
+	url = https://github.com/Dmlehan/sunbaby-api-gateway.git
+	branch = main
